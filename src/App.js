@@ -15,7 +15,7 @@ function App() {
   const moveTimeoutRef = useRef(null);
 
   // Your Discord Webhook URL (replace with yours)
-  const DISCORD_WEBHOOK = 'https://discord.com/api/webhooks/1471971074890797070/I4UhyRvwrZYVZMhhJ84ftPgIt9Xh4LvLvT2WrBY_mLKdArlbtsYMo2HL8Ug7hF0SVH-1';
+  const DISCORD_WEBHOOK = process.env.DISCORD_WEBHOOK;
 
   // Track YES click
   const trackYesClick = async () => {
